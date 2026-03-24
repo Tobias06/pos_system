@@ -1,0 +1,32 @@
+# Framework y utilidades principales
+sqlalchemy>=2.0.0
+python-dotenv>=1.0.0
+loguru>=0.7.0
+bcrypt>=4.0.0
+
+# Reportes y documentos
+reportlab>=4.0.0
+python-barcode>=0.13.0
+Pillow>=10.0.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Para futuro web
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-jose>=3.3.0
+passlib>=1.7.4
+python-multipart>=0.0.6
+
+# Base de datos (para PostgreSQL en producción)
+psycopg2-binary>=2.9.0
+
+# Testing y calidad de código
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
+
+# Utilidades
+pyserial>=3.5
